@@ -20,6 +20,10 @@ section{padding:82px 0}.tag{color:var(--orange)}h2{font-size:clamp(34px,5vw,56px
 .schedule{max-width:700px;background:#20231d;padding:25px 28px;margin-top:28px;border:1px solid #393c34}.rowline{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #41443c}.rowline:last-child{border:0}.rowline strong{color:var(--green)}
 .note{font-size:12px;color:#999;margin-top:18px}.contact{background:var(--orange);color:#171914}.contact .tag{color:#24251e}.contact p{color:#292a22}.contact .btn{background:#171914;border-color:#171914;color:white}.contact .btn.alt{background:transparent;color:#171914}
 footer{background:#0b0c0a;color:#aaa;padding:24px 0;font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+
+.form-section{background:#20231d}.leadform{max-width:760px;margin-top:28px;background:#171914;border:1px solid #45483e;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:900;letter-spacing:1.3px;color:var(--green);text-transform:uppercase}.field input,.field select,.field textarea{width:100%;padding:13px;background:#f4f0e8;color:#171914;border:2px solid transparent;border-radius:0;font:inherit}.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--orange);outline-offset:2px}.leadform button{grid-column:1/-1;cursor:pointer;font:900 12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;padding:16px;background:var(--green);border:2px solid var(--green);color:#111}.form-help{grid-column:1/-1;color:#bcbdb5;font-size:12px;margin:0}.form-error{grid-column:1/-1;color:#ffd16b;font-size:13px;margin:0;display:none}
+@media(max-width:700px){.leadform{grid-template-columns:1fr;padding:18px}.field.full{grid-column:auto}.leadform button,.form-help,.form-error{grid-column:auto}}
+
 @media(max-width:700px){nav div:last-child{display:none}.hero{min-height:660px}.grid,.pricegrid{grid-template-columns:1fr}section{padding:62px 0}h1{letter-spacing:-2px}}
 </style></head>
 <body>
@@ -32,6 +36,34 @@ footer{background:#0b0c0a;color:#aaa;padding:24px 0;font-size:11px}.foot{display
 <article class="tile"><b>03 / DAMAS</b><h3>Damas</h3><p>Un espacio para entrenar, aprender técnica y superarte.</p></article></div></div></section>
 <section class="prices" id="precios"><div class="wrap"><div class="tag">Invierte en ti</div><h2>Da el primer paso.</h2><p>Precios compartidos para esta propuesta de demostración.</p><div class="pricegrid"><div class="price"><small>INSCRIPCIÓN</small><div class="amount">$300</div><small>MXN</small></div><div class="price"><small>CUOTA SEMANAL</small><div class="amount">$200</div><small>MXN / SEMANA</small></div></div><p class="note">Precios por confirmar directamente con el club antes de publicar.</p></div></section>
 <section><div class="wrap"><div class="tag">Encuentra tu grupo</div><h2>Tu próximo round empieza aquí.</h2><p class="lead">Consulta con el club para confirmar los horarios y disponibilidad.</p><div class="schedule"><div class="rowline"><span>Niños</span><strong>4:00 – 5:00</strong></div><div class="rowline"><span>Mixto</span><strong>5:00 – 9:00</strong></div><div class="rowline"><span>Damas</span><strong>9:00 – 10:00</strong></div><div class="rowline"><span>Días</span><strong>Lunes a sábado*</strong></div><p class="note">*Datos preliminares. Falta confirmar si son horarios AM o PM y los días exactos.</p></div></div></section>
+<section class="form-section" id="solicitud"><div class="wrap"><div class="tag">Da el primer paso</div><h2>Solicita información.</h2><p class="lead">Cuéntanos un poco sobre ti y prepara tu mensaje para el equipo de Pantiger. No se envía nada hasta que tú confirmes el envío en WhatsApp.</p><form class="leadform" id="leadForm"><div class="field"><label for="leadName">Nombre</label><input id="leadName" name="nombre" type="text" autocomplete="name" maxlength="70" placeholder="Tu nombre" required></div><div class="field"><label for="leadAge">Edad</label><input id="leadAge" name="edad" type="number" min="3" max="99" inputmode="numeric" placeholder="Tu edad" required></div><div class="field"><label for="leadGroup">Entrenamiento</label><select id="leadGroup" name="grupo" required><option value="">Selecciona un grupo</option><option>Infantil / niños</option><option>Mixto</option><option>Damas</option><option>Quiero orientación</option></select></div><div class="field"><label for="leadTime">Horario de interés</label><select id="leadTime" name="horario"><option value="Por confirmar">Aún no lo sé</option><option>4:00 a 5:00</option><option>5:00 a 9:00</option><option>9:00 a 10:00</option></select></div><div class="field full"><label for="leadNote">¿Algo más que quieras comentar? (opcional)</label><textarea id="leadNote" name="comentario" rows="3" maxlength="300" placeholder="Cuéntanos qué te gustaría aprender..."></textarea></div><p class="form-error" id="formError" role="alert">Revisa tu nombre, edad y grupo antes de continuar.</p><button type="submit">Preparar mensaje en WhatsApp</button><p class="form-help">Al continuar se abrirá WhatsApp con el mensaje listo. Revísalo y pulsa Enviar. Esta página no almacena tus datos.</p></form></div></section>
 <section class="contact" id="contacto"><div class="wrap"><div class="tag">Tu siguiente round comienza aquí</div><h2>¿Listo para entrenar?</h2><p class="lead">Solicita información sobre clases, horarios e inscripción directamente con Pantiger Boxing Club.</p><a class="btn" href="https://wa.me/528124662637?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20las%20clases%20de%20Pantiger%20Boxing%20Club." target="_blank" rel="noopener">Contactar por WhatsApp</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Av.+Perimetral+Nte+815%2C+Colinas+de+Santa+Catarina%2C+Santa+Catarina%2C+Nuevo+Leon" target="_blank" rel="noopener">Ver ubicación</a><p><strong>Av. Perimetral Nte #815, Colinas de Santa Catarina, Santa Catarina, Nuevo León.</strong></p></div></section>
 </main><footer><div class="wrap foot"><span>PANTIGER BOXING CLUB · CONCEPTO WEB</span><span>Demostración preparada por GMZ Digital Solutions · No es sitio oficial</span></div></footer>
+
+<script>
+document.getElementById('leadForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  var name = document.getElementById('leadName').value.trim();
+  var age = document.getElementById('leadAge').value.trim();
+  var group = document.getElementById('leadGroup').value;
+  var time = document.getElementById('leadTime').value;
+  var note = document.getElementById('leadNote').value.trim();
+  var error = document.getElementById('formError');
+  if (!name || !age || Number(age) < 3 || Number(age) > 99 || !group) {
+    error.style.display = 'block';
+    return;
+  }
+  error.style.display = 'none';
+  var message = 'Hola, me gustaría recibir información para entrenar en Pantiger Boxing Club.\n\n' +
+    'Nombre: ' + name + '\n' +
+    'Edad: ' + age + '\n' +
+    'Entrenamiento: ' + group + '\n' +
+    'Horario de interés: ' + time +
+    (note ? '\nComentario: ' + note : '') +
+    '\n\nQuedo pendiente. ¡Gracias!';
+  var url = 'https://wa.me/528124662637?text=' + encodeURIComponent(message);
+  window.open(url, '_blank', 'noopener,noreferrer');
+});
+</script>
+
 </body></html>
